@@ -1,62 +1,111 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Little Monkey Dance — Calm learning apps for kids</title>
-<meta name="description" content="Little Monkey Dance LLC makes calm, visual learning apps for autistic children and their families.">
+<title>Little Monkey Dance — Calm learning apps for autistic kids</title>
+<meta name="description" content="Little Monkey Dance LLC builds calm, simple learning apps for autistic children — visual stories that teach daily routines and language, and a gentle maze game for focus and fine-motor practice. No ads, no subscriptions, fully offline.">
 <style>
-:root{--ink:#243044;--muted:#5b6b82;--coral:#ff7a66;--teal:#2a9d8f;--cream:#fff8ec;--card:#ffffff}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
-header,main,footer{max-width:880px;margin:0 auto;padding:24px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:1.1rem}.brand span{color:var(--coral)}
-nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-weight:600}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding:48px 0 32px}
-h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.08;margin:0 0 16px}
-.lede{font-size:1.2rem;color:var(--muted)}
-.hero img{width:100%;border-radius:28px;box-shadow:0 18px 45px rgba(36,48,68,.16)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:28px 0}
-.card{background:var(--card);border-radius:22px;padding:24px;box-shadow:0 8px 28px rgba(36,48,68,.08)}
-.card h2{margin-top:0}.tag{display:inline-block;background:#e6f4f1;color:#17695e;border-radius:999px;padding:3px 11px;font-size:.85rem;font-weight:700}
-footer{color:var(--muted);border-top:1px solid #eadfc9;margin-top:36px}
-@media(max-width:680px){.hero{grid-template-columns:1fr}}
+  :root{--ink:#243b36;--muted:#5a6f68;--bg:#fdfbf7;--card:#ffffff;--line:#e7e0d2;--accent:#e07856;--accent-soft:#fdeee7;--green:#3e7d5b;--radius:16px}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:var(--green)} .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0}
+  .nav{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none}
+  .brand img{width:38px;height:38px;border-radius:10px}
+  .nav nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+  .nav nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+  .nav nav a:hover{color:var(--ink)}
+  .hero{padding:56px 0 8px;text-align:center}
+  .hero img{width:120px;height:120px;border-radius:28px}
+  .hero h1{font-size:2.2rem;line-height:1.2;margin:18px 0 10px}
+  .hero p.lede{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 auto}
+  .mission{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 26px;margin:34px 0;font-size:1.08rem}
+  .mission strong{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+  h2{font-size:1.45rem;margin:38px 0 6px}
+  .sub{color:var(--muted);margin:0 0 16px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{margin:0 0 6px;font-size:1.15rem}
+  .card p{margin:0 0 12px;color:var(--muted)}
+  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-bottom:10px}
+  .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .principle{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .principle h3{margin:0 0 4px;font-size:1rem}
+  .principle p{margin:0;color:var(--muted);font-size:.95rem}
+  .story{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:34px 0}
+  footer{border-top:1px solid var(--line);margin-top:52px;padding:22px 0 34px;color:var(--muted);font-size:.92rem}
+  footer .wrap{display:flex;gap:18px;flex-wrap:wrap}
+  footer nav{margin-left:auto;display:flex;gap:16px}
+  footer a{color:var(--muted);text-decoration:none}
 </style>
 </head>
 <body>
-<header><nav>
-<div class="brand">Little <span>Monkey</span> Dance</div>
-<div><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
-</nav></header>
-<main>
-<section class="hero">
-<div>
-<h1>Calm learning, one small step at a time.</h1>
-<p class="lede">Little Monkey Dance LLC creates visual, predictable learning apps for autistic children — built to be gentle, clear, and easy for families to use together.</p>
-<p>Our first apps are in development now.</p>
-</div>
-<img src="mascot.webp" alt="A friendly cartoon monkey reading a storybook">
-</section>
-<section class="cards">
-<article class="card">
-<span class="tag">In development</span>
-<h2>Visual stories &amp; routines</h2>
-<p>Short, calm picture stories that show everyday routines step by step — washing hands, brushing teeth, getting ready for school — with simple words children can grow with.</p>
-</article>
-<article class="card">
-<span class="tag">In development</span>
-<h2>Monkey Maze</h2>
-<p>A gentle maze game where children guide a friendly monkey along paths and through garden mazes, practising focus, planning, and finger control. No timers, no scores, no failing.</p>
-</article>
-<article class="card">
-<span class="tag">Our promise</span>
-<h2>Made for families</h2>
-<p>No ads. No pressure. Parent controls for sound, motion, and difficulty — and designs that respect how each child learns.</p>
-</article>
-</section>
+<header><div class="wrap nav">
+  <a class="brand" href="/"><img src="mascot.webp" alt="Little Monkey Dance monkey mascot reading a book">Little Monkey Dance</a>
+  <nav>
+    <a href="about.html">Our Story</a>
+    <a href="visual-story-learning.html">Visual Stories</a>
+    <a href="monkey-maze.html">Monkey Maze</a>
+    <a href="parents.html">For Parents</a>
+    <a href="support.html">Support</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <img src="mascot.webp" alt="Monkey mascot reading a book">
+    <h1>Calm learning, one small step at a time.</h1>
+    <p class="lede">We make simple, gentle apps that help autistic children learn daily routines, language, and focus — built by a parent who has lived the journey, using the techniques that worked for her own child.</p>
+  </section>
+
+  <div class="mission">
+    <strong>Our Mission</strong>
+    To take what helps autistic children learn — learned over years in speech therapy, ABA, and occupational therapy, and at the kitchen table — and turn it into calm, simple tools any family can use at home. One small step, one simple sentence at a time.
+  </div>
+
+  <h2>Our apps</h2>
+  <p class="sub">Two apps, one idea: learning works best when it is calm, predictable, and kind.</p>
+  <div class="cards">
+    <div class="card">
+      <span class="tag">In development</span>
+      <h3>Visual Story Learning</h3>
+      <p>Short visual stories that teach everyday routines — handwashing, brushing teeth, bedtime, toileting — and build speech and language at the same time. Every story uses simple, repeated sentences, a character who looks like your child, and the caregiver words your family actually uses.</p>
+      <a href="visual-story-learning.html">Learn more</a>
+    </div>
+    <div class="card">
+      <span class="tag">In development</span>
+      <h3>Monkey Maze</h3>
+      <p>A gentle maze game that practices focus, planning, and finger control. Drag the monkey through gardens that start as simple paths and grow into real mazes. No timers, no scores, no failing — a wrong turn is just a visit with a friendly ladybug.</p>
+      <a href="monkey-maze.html">Learn more</a>
+    </div>
+  </div>
+
+  <h2>How we build</h2>
+  <p class="sub">The principles behind everything we make.</p>
+  <div class="principles">
+    <div class="principle"><h3>Calm by design</h3><p>Soft colors, gentle sounds, nothing flashing, nothing rushing. Predictable screens a child can trust.</p></div>
+    <div class="principle"><h3>Simple language</h3><p>One idea per step, in short sentences that repeat — because our stories teach words as well as steps.</p></div>
+    <div class="principle"><h3>No pressure, ever</h3><p>No timers, no scores, no streaks, no failing. Progress is celebrated quietly, at the child's pace.</p></div>
+    <div class="principle"><h3>Private and safe</h3><p>No ads, no tracking, no accounts. Progress stays on your device. Our apps work fully offline.</p></div>
+    <div class="principle"><h3>Honest pricing</h3><p>One-time purchases. No subscriptions, no in-app tricks, nothing a child can buy by accident — purchases sit behind a parent gate.</p></div>
+    <div class="principle"><h3>Made by a family</h3><p>A small family company, building for families like ours — and for any child who learns better calmly.</p></div>
+  </div>
+
+  <div class="story">
+    <h2 style="margin-top:0">Why we started</h2>
+    <p>Little Monkey Dance was founded by Arpitha, a computer science engineer and the mother of an autistic child. Over years of speech therapy, ABA, and occupational therapy, she watched her son grow from nonverbal to verbal — and learned, technique by technique, what actually helped. These apps are her way of passing those techniques on to other families. <a href="about.html">Read our story</a></p>
+  </div>
 </main>
-<footer>
-<p>© 2026 Little Monkey Dance LLC. Questions? <a href="mailto:support@littlemonkeydance.com">support@littlemonkeydance.com</a></p>
-</footer>
+
+<footer><div class="wrap">
+  <span>© 2026 Little Monkey Dance LLC</span>
+  <nav>
+    <a href="about.html">Our Story</a>
+    <a href="parents.html">For Parents</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</div></footer>
 </body>
 </html>
