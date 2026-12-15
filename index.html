@@ -4,35 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Little Monkey Dance — Calm learning apps for autistic kids</title>
-<meta name="description" content="Little Monkey Dance LLC builds calm, simple learning apps for autistic children — visual stories that teach daily routines and language, and a gentle maze game for focus and fine-motor practice. No ads, no subscriptions, fully offline.">
+<meta name="description" content="Little Monkey Dance is developing two iPad apps for autistic children. Preview everyday stories and garden mazes, and meet the parent and engineer building them.">
 <style>
   :root{--ink:#243b36;--muted:#5a6f68;--bg:#fdfbf7;--card:#ffffff;--line:#e7e0d2;--accent:#e07856;--accent-soft:#fdeee7;--green:#3e7d5b;--radius:16px}
   *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
   a{color:var(--green)} .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-  header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0}
+  header{border-bottom:1px solid var(--line);background:var(--bg)}
   .nav{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none}
   .brand img{width:38px;height:38px;border-radius:10px}
   .nav nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
   .nav nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
   .nav nav a:hover{color:var(--ink)}
-  .hero{padding:56px 0 8px;text-align:center}
-  .hero img{width:120px;height:120px;border-radius:28px}
-  .hero h1{font-size:2.2rem;line-height:1.2;margin:18px 0 10px}
+  .hero{padding:44px 0 8px;text-align:center}
+  .hero h1{font-size:2.2rem;line-height:1.2;margin:0 0 10px}
   .hero p.lede{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 auto}
-  .mission{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px 26px;margin:34px 0;font-size:1.08rem}
-  .mission strong{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+  .explore{margin:20px 0 4px;font-size:1.08rem}
+  .explore a{font-weight:700}
   h2{font-size:1.45rem;margin:38px 0 6px}
   .sub{color:var(--muted);margin:0 0 16px}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
   .card h3{margin:0 0 6px;font-size:1.15rem}
-  .card p{margin:0 0 12px;color:var(--muted)}
-  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-bottom:10px}
-  .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-  .principle{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
-  .principle h3{margin:0 0 4px;font-size:1rem}
-  .principle p{margin:0;color:var(--muted);font-size:.95rem}
+  .card h3 a{color:var(--ink);text-decoration:none}
+  .card h3 a:hover{text-decoration:underline}
+  .card p{margin:0;color:var(--muted)}
+  .card figure{margin:0 0 14px}
+  .card figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px;display:block}
+  .card figcaption{color:var(--muted);font-size:.92rem;margin-top:6px}
+  .tag{display:inline-block;background:var(--accent-soft);color:#8a3d27;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-bottom:10px}
   .story{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:34px 0}
   footer{border-top:1px solid var(--line);margin-top:52px;padding:22px 0 34px;color:var(--muted);font-size:.92rem}
   footer .wrap{display:flex;gap:18px;flex-wrap:wrap}
@@ -41,79 +41,71 @@
 </style>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Little Monkey Dance — Calm learning apps for autistic kids">
-<meta property="og:description" content="Calm, simple learning apps for autistic children, built by a parent-engineer from the techniques that helped her own son. No ads, no subscriptions, fully offline.">
+<meta property="og:description" content="Little Monkey Dance is developing two iPad apps for autistic children. Preview everyday stories and garden mazes, and meet the parent and engineer building them.">
 <meta property="og:image" content="https://littlemonkeydance.com/mascot.webp">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","name":"Little Monkey Dance LLC","url":"https://littlemonkeydance.com/","logo":"https://littlemonkeydance.com/mascot.webp","email":"hello@littlemonkeydance.com","founder":{"@type":"Person","name":"Arpitha","jobTitle":"Founder"},"description":"A small family company building calm learning apps for autistic children.","address":{"@type":"PostalAddress","addressRegion":"GA","addressCountry":"US"}},
 {"@type":"WebSite","name":"Little Monkey Dance","url":"https://littlemonkeydance.com/"},
-{"@type":"SoftwareApplication","name":"Visual Story Learning","applicationCategory":"EducationalApplication","operatingSystem":"iOS (iPad)","description":"Short visual stories that teach autistic children daily routines and language together, with simple repeated sentences and calm narration.","creator":{"@type":"Organization","name":"Little Monkey Dance LLC"}},
-{"@type":"SoftwareApplication","name":"Monkey Maze","applicationCategory":"EducationalApplication","operatingSystem":"iOS (iPad)","description":"A calm maze game for autistic kids that practices focus, planning, and fine-motor control. No timers, scores, or failing.","creator":{"@type":"Organization","name":"Little Monkey Dance LLC"}}
+{"@type":"SoftwareApplication","name":"Visual Story Learning","applicationCategory":"EducationalApplication","operatingSystem":"iOS (iPad)","description":"Short visual stories for practicing everyday routines and the words that go with them, with simple repeated sentences and optional narration.","creator":{"@type":"Organization","name":"Little Monkey Dance LLC"}},
+{"@type":"SoftwareApplication","name":"Monkey Maze","applicationCategory":"EducationalApplication","operatingSystem":"iOS (iPad)","description":"A calm maze game in development for autistic kids. Practice following a path, choosing a turn and finding a way back. No timers, scores, or failing.","creator":{"@type":"Organization","name":"Little Monkey Dance LLC"}}
 ]}
 </script>
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="/"><img src="mascot.webp" alt="Little Monkey Dance monkey mascot reading a book">Little Monkey Dance</a>
+  <a class="brand" href="/"><img src="mascot.webp" alt="">Little Monkey Dance</a>
   <nav>
-    <a href="about.html">Our Story</a>
-    <a href="visual-story-learning.html">Visual Stories</a>
+    <a href="visual-story-learning.html">Visual Story Learning</a>
     <a href="monkey-maze.html">Monkey Maze</a>
     <a href="parents.html">For Parents</a>
+    <a href="about.html">Our Story</a>
     <a href="support.html">Support</a>
   </nav>
 </div></header>
 
 <main class="wrap">
   <section class="hero">
-    <img src="mascot.webp" alt="Monkey mascot reading a book">
-    <h1>Calm learning, one small step at a time.</h1>
-    <p class="lede">We make simple, gentle apps that help autistic children learn daily routines, language, and focus — built by a parent who has lived the journey, using the techniques that worked for her own child.</p>
+    <h1>Calm iPad apps for autistic children</h1>
+    <p class="lede">Practice a familiar routine together or guide a monkey through a garden. We have two apps in development for children in preschool and elementary school.</p>
+    <p class="explore"><a href="visual-story-learning.html">Explore Visual Story Learning</a> · <a href="monkey-maze.html">Explore Monkey Maze</a></p>
   </section>
 
-  <div class="mission">
-    <strong>Our Mission</strong>
-    To take what helps autistic children learn — learned over years in speech therapy, ABA, and occupational therapy, and at the kitchen table — and turn it into calm, simple tools any family can use at home. One small step, one simple sentence at a time.
-  </div>
-
-  <h2>Our apps</h2>
-  <p class="sub">Two apps, one idea: learning works best when it is calm, predictable, and kind.</p>
-  <div class="cards">
+  <div class="cards" style="margin-top:26px">
     <div class="card">
-      <span class="tag">In development</span>
-      <h3>Visual Story Learning</h3>
-      <p>Short visual stories that teach everyday routines — handwashing, brushing teeth, bedtime, toileting — and build speech and language at the same time. Every story uses simple, repeated sentences, a character who looks like your child, and the caregiver words your family actually uses.</p>
-      <a href="visual-story-learning.html">Learn more</a>
+      <figure>
+        <img src="images/stories-home-960.webp" srcset="images/stories-home-480.webp 480w, images/stories-home-960.webp 960w" sizes="(max-width: 640px) 100vw, 440px" alt="Story cards for washing hands, brushing teeth and bedtime, with play or lock symbols.">
+        <figcaption>Choose a familiar routine.</figcaption>
+      </figure>
+      <span class="tag">In development for iPad</span>
+      <h3><a href="visual-story-learning.html">Visual Story Learning</a></h3>
+      <p>What comes after rinsing? Follow a routine like washing hands, one short sentence at a time. Tap <strong>Next</strong> when you’re ready.</p>
     </div>
     <div class="card">
-      <span class="tag">In development</span>
-      <h3>Monkey Maze</h3>
-      <p>A gentle maze game that practices focus, planning, and finger control. Drag the monkey through gardens that start as simple paths and grow into real mazes. No timers, no scores, no failing — a wrong turn is just a visit with a friendly ladybug.</p>
-      <a href="monkey-maze.html">Learn more</a>
+      <figure>
+        <img src="images/maze-home-960.webp" srcset="images/maze-home-480.webp 480w, images/maze-home-960.webp 960w" sizes="(max-width: 640px) 100vw, 440px" alt="Monkey starts at the lower left. The rabbit waits at the upper right, with a snail on a side path.">
+        <figcaption>Find a path to the rabbit.</figcaption>
+      </figure>
+      <span class="tag">In development for iPad</span>
+      <h3><a href="monkey-maze.html">Monkey Maze</a></h3>
+      <p>Drag Monkey along a path to a friend. Stop for a moment or turn back at a fork. Monkey waits wherever you lift your finger.</p>
     </div>
   </div>
 
-  <h2>How we build</h2>
-  <p class="sub">The principles behind everything we make.</p>
-  <div class="principles">
-    <div class="principle"><h3>Calm by design</h3><p>Soft colors, gentle sounds, nothing flashing, nothing rushing. Predictable screens a child can trust.</p></div>
-    <div class="principle"><h3>Simple language</h3><p>One idea per step, in short sentences that repeat — because our stories teach words as well as steps.</p></div>
-    <div class="principle"><h3>No pressure, ever</h3><p>No timers, no scores, no streaks, no failing. Progress is celebrated quietly, at the child's pace.</p></div>
-    <div class="principle"><h3>Private and safe</h3><p>No ads, no tracking, no accounts. Progress stays on your device. Our apps work fully offline.</p></div>
-    <div class="principle"><h3>Honest pricing</h3><p>One-time purchases. No subscriptions, no in-app tricks, nothing a child can buy by accident — purchases sit behind a parent gate.</p></div>
-    <div class="principle"><h3>Made by a family</h3><p>A small family company, building for families like ours — and for any child who learns better calmly.</p></div>
-  </div>
+  <h2>How families set the pace</h2>
+  <p class="sub">Choose less motion in a story. Turn off individual sounds in a maze. Repeat an activity whenever you like. <a href="parents.html">See what parents can adjust, and what the apps will cost</a>.</p>
 
   <div class="story">
-    <h2 style="margin-top:0">Why we started</h2>
-    <p>"My son was two and a half when he was diagnosed with autism. He had no words. For more than five years we did everything — speech therapy, ABA, occupational therapy — and I learned, technique by technique, how my child learns. In our home, the iPad was never free rein; it always had a job to do. I built these apps to pass on what worked for us, to families walking the same road." <em>— Arpitha, founder</em> <a href="about.html">Read our story</a></p>
+    <h2 style="margin-top:0">Meet Arpitha, founder and app developer</h2>
+    <p>Arpitha is a computer science engineer and the mother of an autistic child. She started Little Monkey Dance, a family studio in Georgia, to build iPad apps around the small steps her family practiced at home. <a href="about.html">How Arpitha designs the apps</a></p>
   </div>
 </main>
 
 <footer><div class="wrap">
   <span>© 2026 Little Monkey Dance LLC</span>
   <nav>
+    <a href="/">Home</a>
     <a href="about.html">Our Story</a>
     <a href="parents.html">For Parents</a>
     <a href="support.html">Support</a>
