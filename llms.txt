@@ -1,0 +1,26 @@
+# Little Monkey Dance LLC
+
+> Little Monkey Dance LLC is a small family company in Georgia, USA, that builds calm learning apps for autistic children (preschool and elementary, roughly ages 3-8). The founder, Arpitha, is a computer science engineer and the mother of an autistic child. Her son was diagnosed at two and a half and was nonverbal; over more than five years of speech therapy, ABA, and occupational therapy — and her own intensive research — he became verbal. The apps turn the techniques that helped him (small visible steps, simple repeated language, calm predictable design) into tools for other families.
+
+Key facts:
+- Apps are iPad apps, fully offline after download, with no ads, no accounts, no tracking, and no subscriptions. Full access is a one-time purchase behind a parent gate.
+- The apps are learning and practice tools. They support learning and sit alongside therapy and school; they do not provide therapy or treatment.
+- Both apps are currently in development (pre-launch).
+
+## Apps
+
+- [Visual Story Learning](https://littlemonkeydance.com/visual-story-learning.html): Short visual stories that teach daily routines and language together. Each story breaks a routine into a few clear steps with one simple sentence per step, calm narration, a choice of child character (boy, girl, or child), and family words (Mom, Dad, Mom & Dad, or grown-up). Stories are organized into seven centers: Toileting; Hygiene & Bath; Daily Routines; Feelings & Calm; Social & Play; School & Safety; Doctor, Dentist & Haircut. Ten stories are free; centers unlock individually or as a full pack. Skills practiced: daily-living steps, speech and language (key words repeated across stories), independence, and knowing what to expect in new situations.
+- [Monkey Maze](https://littlemonkeydance.com/monkey-maze.html): A calm maze game for focus, planning, and fine-motor practice. The monkey moves only while the child's finger stays on the path. Mazes grow from wide simple paths to 13x13 gardens. No timers, scores, grades, or failing; dead ends hold small pleasant moments. Parent controls include trail and guide-dot help, corridor width, sound, and a maximum difficulty cap, plus gentle progress views. A new Maze of the Day arrives daily.
+
+## Pages
+
+- [Home](https://littlemonkeydance.com/): Mission, both apps, and the company's design principles (calm by design, simple language, no pressure, private and safe, honest one-time pricing).
+- [Our Story](https://littlemonkeydance.com/about.html): The founder's story in her own words — diagnosis at two and a half, five years of therapy and learning, and why she built these apps.
+- [For Parents](https://littlemonkeydance.com/parents.html): Who the apps are for, what they teach, safety and privacy, pricing model, offline use, and device requirements.
+- [Support](https://littlemonkeydance.com/support.html): Contact support@littlemonkeydance.com.
+- [Privacy](https://littlemonkeydance.com/privacy.html): No personal data is collected from children; progress stays on the device; purchases are handled by Apple.
+
+## Contact
+
+- General: hello@littlemonkeydance.com
+- Support: support@littlemonkeydance.com
