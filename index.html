@@ -6,7 +6,7 @@
 <title>Little Monkey Dance — Calm learning apps for autistic kids</title>
 <meta name="description" content="Little Monkey Dance is developing two iPad apps for autistic children. Preview everyday stories and garden mazes, and meet the parent and engineer building them.">
 <style>
-  :root{--ink:#243b36;--muted:#5a6f68;--bg:#fdfbf7;--card:#ffffff;--line:#e7e0d2;--accent:#e07856;--accent-soft:#fdeee7;--green:#3e7d5b;--radius:16px}
+  :root{--ink:#264233;--muted:#5c7263;--bg:#f3f8ea;--card:#fffdf7;--line:#dbe7cb;--accent:#e07856;--accent-soft:#fbf0da;--green:#3e7d5b;--radius:20px}
   *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
   a{color:var(--green)} .wrap{max-width:960px;margin:0 auto;padding:0 20px}
   header{border-bottom:1px solid var(--line);background:var(--bg)}
@@ -20,11 +20,12 @@
   .hero h1{font-size:2.2rem;line-height:1.2;margin:0 0 10px}
   .hero p.lede{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 auto}
   .explore{margin:20px 0 4px;font-size:1.08rem}
+  .trail{height:14px;margin:28px auto 2px;max-width:520px;background-image:radial-gradient(circle,#9db98f 3.2px,transparent 3.8px);background-size:26px 14px;background-repeat:repeat-x;background-position:center;opacity:.85}
   .explore a{font-weight:700}
   h2{font-size:1.45rem;margin:38px 0 6px}
   .sub{color:var(--muted);margin:0 0 16px}
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px};box-shadow:0 2px 12px rgba(62,125,91,.08)}
   .card h3{margin:0 0 6px;font-size:1.15rem}
   .card h3 a{color:var(--ink);text-decoration:none}
   .card h3 a:hover{text-decoration:underline}
@@ -33,7 +34,7 @@
   .card figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px;display:block}
   .card figcaption{color:var(--muted);font-size:.92rem;margin-top:6px}
   .tag{display:inline-block;background:var(--accent-soft);color:#8a3d27;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600;margin-bottom:10px}
-  .story{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:34px 0}
+  .story{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:34px 0}
   footer{border-top:1px solid var(--line);margin-top:52px;padding:22px 0 34px;color:var(--muted);font-size:.92rem}
   footer .wrap{display:flex;gap:18px;flex-wrap:wrap}
   footer nav{margin-left:auto;display:flex;gap:16px}
@@ -70,6 +71,7 @@
     <h1>Calm iPad apps for autistic children</h1>
     <p class="lede">Practice a familiar routine together or guide a monkey through a garden. We have two apps in development for children in preschool and elementary school.</p>
     <p class="explore"><a href="visual-story-learning.html">Explore Visual Story Learning</a> · <a href="monkey-maze.html">Explore Monkey Maze</a></p>
+    <div class="trail" aria-hidden="true"></div>
   </section>
 
   <div class="cards" style="margin-top:26px">
