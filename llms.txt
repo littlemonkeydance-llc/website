@@ -1,17 +1,17 @@
 # Little Monkey Dance LLC
 
-> Little Monkey Dance LLC is a small family company in Georgia, USA, that builds calm learning apps for autistic children (preschool and elementary, roughly ages 3-8). The founder, Arpitha, is a computer science engineer and the mother of an autistic child. Her son was diagnosed at two and a half and was nonverbal; over more than five years of speech therapy, ABA, and occupational therapy — and her own intensive research — he became verbal. The apps turn the techniques that helped him (small visible steps, simple repeated language, calm predictable design) into tools for other families.
+> Little Monkey Dance LLC is a family-founded company in Georgia, USA, building a growing library of calm learning apps for autistic children (preschool and elementary, roughly ages 3-8). The founder, Arpitha, is a computer science engineer and the mother of an autistic child. Her son was diagnosed at two and a half and was nonverbal; over more than five years of speech therapy, ABA, and occupational therapy — and her own intensive research — he became verbal. The apps turn the techniques that helped him (small visible steps, simple repeated language, calm predictable design) into tools for other families.
 
 Key facts:
 - All three apps work offline. Internet is needed for purchases and restores. No ads, accounts, tracking or subscriptions. Paid access will be through one-time purchases. Prices will be confirmed before launch.
 - The apps are learning and practice tools. They support learning and sit alongside therapy and school; they do not provide therapy or treatment.
-- None of the apps are on the App Store yet.
+- Monkey Maze is in App Store review and releases first; Visual Story Learning launches January 2027; Hear It, Tap It follows, with a suite of first-concepts games in development.
 
 ## Apps
 
 - [Visual Story Learning](https://littlemonkeydance.com/visual-story-learning.html): Coming January 2027, 34 stories for iPad. Short visual stories for practicing everyday routines and the words that go with them. Each story breaks a routine into a few clear steps with one simple sentence per step, optional narration by one calm voice, a choice of child character (boy, girl, or child), and a choice of which adult the stories show and name (Mom, Dad, Mom & Dad, or grown-up). Stories are organized into seven centers: Toileting; Hygiene & Bath; Daily Routines; Feelings & Calm; Social & Play; School & Safety; Doctor, Dentist & Haircut. Ten stories are free; centers will unlock individually or as a Full Pack. Skills practiced: daily-living steps, key words highlighted when they appear, and knowing what to expect in new situations.
-- [Monkey Maze](https://littlemonkeydance.com/monkey-maze.html): In testing for iPad. Guide Monkey along soft, worn-grass paths to the banana tree waiting at the end of every maze. Practice following a path, choosing a turn and finding a way back. The monkey moves only while the child's finger stays on the path, and waits when the finger lifts. Mazes grow from wide simple paths to 9x9 gardens. No timers, scores, grades, or failing; dead ends hold small pleasant moments. Parents can adjust the paw-print trail, limit which levels appear, and tap a leaf for Quiet. Maze of the Day uses the date on the iPad.
-- [Hear It, Tap It](https://littlemonkeydance.com/hear-it-tap-it.html): In testing for iPad and iPhone. Hear a spoken word and tap its picture. 150 words growing to 300, with six everyday sets and My Words.
+- [Monkey Maze](https://littlemonkeydance.com/monkey-maze.html): Coming soon for iPad (in App Store review). Guide Monkey along soft, worn-grass paths to the banana tree waiting at the end of every maze. Practice following a path, choosing a turn and finding a way back. The monkey moves only while the child's finger stays on the path, and waits when the finger lifts. Mazes grow from wide simple paths to 11x11 gardens. No timers, scores, grades, or failing; dead ends hold small pleasant moments. Parents can adjust the paw-print trail, limit which levels appear, and tap a leaf for Quiet. Maze of the Day uses the date on the iPad.
+- [Hear It, Tap It](https://littlemonkeydance.com/hear-it-tap-it.html): Coming soon for iPad and iPhone. Hear a spoken word and tap its picture. 150 words growing to 300, with six everyday sets and My Words.
 
 ## Pages
 
